@@ -1,0 +1,1125 @@
+::::::::::: document
+  ------------- ------
+  github_url:   hide
+  ------------- ------
+
+:::::::::: {#theme .section}
+[]{#class-theme}
+
+# Theme
+
+**Inherits:** :ref:\`Resource\<class_Resource\>\` **\<**
+:ref:\`RefCounted\<class_RefCounted\>\` **\<**
+:ref:\`Object\<class_Object\>\`
+
+A resource used for styling/skinning :ref:\`Control\<class_Control\>\`s
+and :ref:\`Window\<class_Window\>\`s.
+
+::: {#description .classref-introduction-group .section}
+## Description
+
+A resource used for styling/skinning :ref:\`Control\<class_Control\>\`
+and :ref:\`Window\<class_Window\>\` nodes. While individual controls can
+be styled using their local theme overrides (see
+:ref:\`Control.add_theme_color_override()\<class_Control_method_add_theme_color_override\>\`),
+theme resources allow you to store and apply the same settings across
+all controls sharing the same type (e.g. style all
+:ref:\`Button\<class_Button\>\`s the same). One theme resource can be
+used for the entire project, but you can also set a separate theme
+resource to a branch of control nodes. A theme resource assigned to a
+control applies to the control itself, as well as all of its direct and
+indirect children (as long as a chain of controls is uninterrupted).
+
+Use
+:ref:\`ProjectSettings.gui/theme/custom\<class_ProjectSettings_property_gui/theme/custom\>\`
+to set up a project-scope theme that will be available to every control
+in your project.
+
+Use :ref:\`Control.theme\<class_Control_property_theme\>\` of any
+control node to set up a theme that will be available to that control
+and all of its direct and indirect children.
+:::
+
+::: {#tutorials .classref-introduction-group .section}
+## Tutorials
+
+- :doc:\`GUI skinning \<../tutorials/ui/gui_skinning\>\`
+- :doc:\`Using the theme editor
+  \<../tutorials/ui/gui_using_theme_editor\>\`
+:::
+
+::: {#properties .classref-reftable-group .section}
+## Properties
+
+  ------------------------------- ------------------------------------------------------------------------ ----------------------------------
+  :ref:\`float\<class_float\>\`   :ref:\`default_base_scale\<class_Theme_property_default_base_scale\>\`   `0.0`{.docutils .literal}
+  :ref:\`Font\<class_Font\>\`     :ref:\`default_font\<class_Theme_property_default_font\>\`                
+  :ref:\`int\<class_int\>\`       :ref:\`default_font_size\<class_Theme_property_default_font_size\>\`     [`-1`{.docutils .literal}](.pre)
+  ------------------------------- ------------------------------------------------------------------------ ----------------------------------
+:::
+
+::: {#methods .classref-reftable-group .section}
+## Methods
+
+  ------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  \|void\|                                                :ref:\`add_type\<class_Theme_method_add_type\>\`(theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear\<class_Theme_method_clear\>\`()
+  \|void\|                                                :ref:\`clear_color\<class_Theme_method_clear_color\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_constant\<class_Theme_method_clear_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_font\<class_Theme_method_clear_font\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_font_size\<class_Theme_method_clear_font_size\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_icon\<class_Theme_method_clear_icon\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_stylebox\<class_Theme_method_clear_stylebox\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_theme_item\<class_Theme_method_clear_theme_item\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`clear_type_variation\<class_Theme_method_clear_type_variation\>\`(theme_type: :ref:\`StringName\<class_StringName\>\`)
+  :ref:\`Color\<class_Color\>\`                           :ref:\`get_color\<class_Theme_method_get_color\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_color_list\<class_Theme_method_get_color_list\>\`(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_color_type_list\<class_Theme_method_get_color_type_list\>\`() \|const\|
+  :ref:\`int\<class_int\>\`                               :ref:\`get_constant\<class_Theme_method_get_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_constant_list\<class_Theme_method_get_constant_list\>\`(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_constant_type_list\<class_Theme_method_get_constant_type_list\>\`() \|const\|
+  :ref:\`Font\<class_Font\>\`                             :ref:\`get_font\<class_Theme_method_get_font\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_font_list\<class_Theme_method_get_font_list\>\`(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`int\<class_int\>\`                               :ref:\`get_font_size\<class_Theme_method_get_font_size\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_font_size_list\<class_Theme_method_get_font_size_list\>\`(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_font_size_type_list\<class_Theme_method_get_font_size_type_list\>\`() \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_font_type_list\<class_Theme_method_get_font_type_list\>\`() \|const\|
+  :ref:\`Texture2D\<class_Texture2D\>\`                   :ref:\`get_icon\<class_Theme_method_get_icon\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_icon_list\<class_Theme_method_get_icon_list\>\`(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_icon_type_list\<class_Theme_method_get_icon_type_list\>\`() \|const\|
+  :ref:\`StyleBox\<class_StyleBox\>\`                     :ref:\`get_stylebox\<class_Theme_method_get_stylebox\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_stylebox_list\<class_Theme_method_get_stylebox_list\>\`(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_stylebox_type_list\<class_Theme_method_get_stylebox_type_list\>\`() \|const\|
+  :ref:\`Variant\<class_Variant\>\`                       :ref:\`get_theme_item\<class_Theme_method_get_theme_item\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_theme_item_list\<class_Theme_method_get_theme_item_list\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`, theme_type: :ref:\`String\<class_String\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_theme_item_type_list\<class_Theme_method_get_theme_item_type_list\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_type_list\<class_Theme_method_get_type_list\>\`() \|const\|
+  :ref:\`StringName\<class_StringName\>\`                 :ref:\`get_type_variation_base\<class_Theme_method_get_type_variation_base\>\`(theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`   :ref:\`get_type_variation_list\<class_Theme_method_get_type_variation_list\>\`(base_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_color\<class_Theme_method_has_color\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_constant\<class_Theme_method_has_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_default_base_scale\<class_Theme_method_has_default_base_scale\>\`() \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_default_font\<class_Theme_method_has_default_font\>\`() \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_default_font_size\<class_Theme_method_has_default_font_size\>\`() \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_font\<class_Theme_method_has_font\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_font_size\<class_Theme_method_has_font_size\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_icon\<class_Theme_method_has_icon\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_stylebox\<class_Theme_method_has_stylebox\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`has_theme_item\<class_Theme_method_has_theme_item\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  :ref:\`bool\<class_bool\>\`                             :ref:\`is_type_variation\<class_Theme_method_is_type_variation\>\`(theme_type: :ref:\`StringName\<class_StringName\>\`, base_type: :ref:\`StringName\<class_StringName\>\`) \|const\|
+  \|void\|                                                :ref:\`merge_with\<class_Theme_method_merge_with\>\`(other: :ref:\`Theme\<class_Theme\>\`)
+  \|void\|                                                :ref:\`remove_type\<class_Theme_method_remove_type\>\`(theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_color\<class_Theme_method_rename_color\>\`(old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_constant\<class_Theme_method_rename_constant\>\`(old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_font\<class_Theme_method_rename_font\>\`(old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_font_size\<class_Theme_method_rename_font_size\>\`(old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_icon\<class_Theme_method_rename_icon\>\`(old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_stylebox\<class_Theme_method_rename_stylebox\>\`(old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_theme_item\<class_Theme_method_rename_theme_item\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`, old_name: :ref:\`StringName\<class_StringName\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`rename_type\<class_Theme_method_rename_type\>\`(old_theme_type: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`)
+  \|void\|                                                :ref:\`set_color\<class_Theme_method_set_color\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, color: :ref:\`Color\<class_Color\>\`)
+  \|void\|                                                :ref:\`set_constant\<class_Theme_method_set_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, constant: :ref:\`int\<class_int\>\`)
+  \|void\|                                                :ref:\`set_font\<class_Theme_method_set_font\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, font: :ref:\`Font\<class_Font\>\`)
+  \|void\|                                                :ref:\`set_font_size\<class_Theme_method_set_font_size\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, font_size: :ref:\`int\<class_int\>\`)
+  \|void\|                                                :ref:\`set_icon\<class_Theme_method_set_icon\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, texture: :ref:\`Texture2D\<class_Texture2D\>\`)
+  \|void\|                                                :ref:\`set_stylebox\<class_Theme_method_set_stylebox\>\`(name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, texture: :ref:\`StyleBox\<class_StyleBox\>\`)
+  \|void\|                                                :ref:\`set_theme_item\<class_Theme_method_set_theme_item\>\`(data_type: :ref:\`DataType\<enum_Theme_DataType\>\`, name: :ref:\`StringName\<class_StringName\>\`, theme_type: :ref:\`StringName\<class_StringName\>\`, value: :ref:\`Variant\<class_Variant\>\`)
+  \|void\|                                                :ref:\`set_type_variation\<class_Theme_method_set_type_variation\>\`(theme_type: :ref:\`StringName\<class_StringName\>\`, base_type: :ref:\`StringName\<class_StringName\>\`)
+  ------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+:::
+
+------------------------------------------------------------------------
+
+::: {#enumerations .classref-descriptions-group .section}
+## Enumerations
+
+enum **DataType**: :ref:\`🔗\<enum_Theme_DataType\>\`
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_COLOR** =
+`0`{.docutils .literal}
+
+Theme\'s :ref:\`Color\<class_Color\>\` item type.
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_CONSTANT** =
+`1`{.docutils .literal}
+
+Theme\'s constant item type.
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_FONT** =
+`2`{.docutils .literal}
+
+Theme\'s :ref:\`Font\<class_Font\>\` item type.
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_FONT_SIZE** =
+`3`{.docutils .literal}
+
+Theme\'s font size item type.
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_ICON** =
+`4`{.docutils .literal}
+
+Theme\'s icon :ref:\`Texture2D\<class_Texture2D\>\` item type.
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_STYLEBOX** =
+`5`{.docutils .literal}
+
+Theme\'s :ref:\`StyleBox\<class_StyleBox\>\` item type.
+
+:ref:\`DataType\<enum_Theme_DataType\>\` **DATA_TYPE_MAX** =
+`6`{.docutils .literal}
+
+Maximum value for the DataType enum.
+:::
+
+------------------------------------------------------------------------
+
+::: {#property-descriptions .classref-descriptions-group .section}
+## Property Descriptions
+
+:ref:\`float\<class_float\>\` **default_base_scale** = `0.0`{.docutils
+.literal} :ref:\`🔗\<class_Theme_property_default_base_scale\>\`
+
+- \|void\| **set_default_base_scale**(value:
+  :ref:\`float\<class_float\>\`)
+- :ref:\`float\<class_float\>\` **get_default_base_scale**()
+
+The default base scale factor of this theme resource. Used by some
+controls to scale their visual properties based on the global scale
+factor. If this value is set to `0.0`{.docutils .literal}, the global
+scale factor is used (see
+:ref:\`ThemeDB.fallback_base_scale\<class_ThemeDB_property_fallback_base_scale\>\`).
+
+Use
+:ref:\`has_default_base_scale()\<class_Theme_method_has_default_base_scale\>\`
+to check if this value is valid.
+
+------------------------------------------------------------------------
+
+:ref:\`Font\<class_Font\>\` **default_font**
+:ref:\`🔗\<class_Theme_property_default_font\>\`
+
+- \|void\| **set_default_font**(value: :ref:\`Font\<class_Font\>\`)
+- :ref:\`Font\<class_Font\>\` **get_default_font**()
+
+The default font of this theme resource. Used as the default value when
+trying to fetch a font resource that doesn\'t exist in this theme or is
+in invalid state. If the default font is also missing or invalid, the
+engine fallback value is used (see
+:ref:\`ThemeDB.fallback_font\<class_ThemeDB_property_fallback_font\>\`).
+
+Use :ref:\`has_default_font()\<class_Theme_method_has_default_font\>\`
+to check if this value is valid.
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **default_font_size** = [`-1`{.docutils
+.literal}](.pre) :ref:\`🔗\<class_Theme_property_default_font_size\>\`
+
+- \|void\| **set_default_font_size**(value: :ref:\`int\<class_int\>\`)
+- :ref:\`int\<class_int\>\` **get_default_font_size**()
+
+The default font size of this theme resource. Used as the default value
+when trying to fetch a font size value that doesn\'t exist in this theme
+or is in invalid state. If the default font size is also missing or
+invalid, the engine fallback value is used (see
+:ref:\`ThemeDB.fallback_font_size\<class_ThemeDB_property_fallback_font_size\>\`).
+
+Values below `1`{.docutils .literal} are invalid and can be used to
+unset the property. Use
+:ref:\`has_default_font_size()\<class_Theme_method_has_default_font_size\>\`
+to check if this value is valid.
+:::
+
+------------------------------------------------------------------------
+
+::: {#method-descriptions .classref-descriptions-group .section}
+## Method Descriptions
+
+\|void\| **add_type**(theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_add_type\>\`
+
+Adds an empty theme type for every valid data type.
+
+**Note:** Empty types are not saved with the theme. This method only
+exists to perform in-memory changes to the resource. Use available
+`set_*`{.docutils .literal} methods to add theme items.
+
+------------------------------------------------------------------------
+
+\|void\| **clear**() :ref:\`🔗\<class_Theme_method_clear\>\`
+
+Removes all the theme properties defined on the theme resource.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_color**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_color\>\`
+
+Removes the :ref:\`Color\<class_Color\>\` property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_color()\<class_Theme_method_has_color\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_constant**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_constant\>\`
+
+Removes the constant property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_constant()\<class_Theme_method_has_constant\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_font**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_font\>\`
+
+Removes the :ref:\`Font\<class_Font\>\` property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_font()\<class_Theme_method_has_font\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_font_size**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_font_size\>\`
+
+Removes the font size property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_font_size()\<class_Theme_method_has_font_size\>\` to check
+for existence.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_icon**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_icon\>\`
+
+Removes the icon property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_icon()\<class_Theme_method_has_icon\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_stylebox**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_stylebox\>\`
+
+Removes the :ref:\`StyleBox\<class_StyleBox\>\` property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_stylebox()\<class_Theme_method_has_stylebox\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_theme_item**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_theme_item\>\`
+
+Removes the theme property of `data_type`{.docutils .literal} defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Fails if it doesn\'t exist. Use
+:ref:\`has_theme_item()\<class_Theme_method_has_theme_item\>\` to check
+for existence.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+\|void\| **clear_type_variation**(theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_clear_type_variation\>\`
+
+Unmarks `theme_type`{.docutils .literal} as being a variation of another
+theme type. See
+:ref:\`set_type_variation()\<class_Theme_method_set_type_variation\>\`.
+
+------------------------------------------------------------------------
+
+:ref:\`Color\<class_Color\>\` **get_color**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_color\>\`
+
+Returns the :ref:\`Color\<class_Color\>\` property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Returns the default color value if the property doesn\'t exist. Use
+:ref:\`has_color()\<class_Theme_method_has_color\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_color_list**(theme_type: :ref:\`String\<class_String\>\`)
+\|const\| :ref:\`🔗\<class_Theme_method_get_color_list\>\`
+
+Returns a list of names for :ref:\`Color\<class_Color\>\` properties
+defined with `theme_type`{.docutils .literal}. Use
+:ref:\`get_color_type_list()\<class_Theme_method_get_color_type_list\>\`
+to get a list of possible theme type names.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_color_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_color_type_list\>\`
+
+Returns a list of all unique theme type names for
+:ref:\`Color\<class_Color\>\` properties. Use
+:ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get a
+list of all unique theme types.
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **get_constant**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_constant\>\`
+
+Returns the constant property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}, if it exists.
+
+Returns `0`{.docutils .literal} if the property doesn\'t exist. Use
+:ref:\`has_constant()\<class_Theme_method_has_constant\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_constant_list**(theme_type: :ref:\`String\<class_String\>\`)
+\|const\| :ref:\`🔗\<class_Theme_method_get_constant_list\>\`
+
+Returns a list of names for constant properties defined with
+`theme_type`{.docutils .literal}. Use
+:ref:\`get_constant_type_list()\<class_Theme_method_get_constant_type_list\>\`
+to get a list of possible theme type names.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_constant_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_constant_type_list\>\`
+
+Returns a list of all unique theme type names for constant properties.
+Use :ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get
+a list of all unique theme types.
+
+------------------------------------------------------------------------
+
+:ref:\`Font\<class_Font\>\` **get_font**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_font\>\`
+
+Returns the :ref:\`Font\<class_Font\>\` property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Returns the default theme font if the property doesn\'t exist and the
+default theme font is set up (see
+:ref:\`default_font\<class_Theme_property_default_font\>\`). Use
+:ref:\`has_font()\<class_Theme_method_has_font\>\` to check for
+existence of the property and
+:ref:\`has_default_font()\<class_Theme_method_has_default_font\>\` to
+check for existence of the default theme font.
+
+Returns the engine fallback font value, if neither exist (see
+:ref:\`ThemeDB.fallback_font\<class_ThemeDB_property_fallback_font\>\`).
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_font_list**(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_font_list\>\`
+
+Returns a list of names for :ref:\`Font\<class_Font\>\` properties
+defined with `theme_type`{.docutils .literal}. Use
+:ref:\`get_font_type_list()\<class_Theme_method_get_font_type_list\>\`
+to get a list of possible theme type names.
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **get_font_size**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_font_size\>\`
+
+Returns the font size property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}, if it exists.
+
+Returns the default theme font size if the property doesn\'t exist and
+the default theme font size is set up (see
+:ref:\`default_font_size\<class_Theme_property_default_font_size\>\`).
+Use :ref:\`has_font_size()\<class_Theme_method_has_font_size\>\` to
+check for existence of the property and
+:ref:\`has_default_font_size()\<class_Theme_method_has_default_font_size\>\`
+to check for existence of the default theme font.
+
+Returns the engine fallback font size value, if neither exist (see
+:ref:\`ThemeDB.fallback_font_size\<class_ThemeDB_property_fallback_font_size\>\`).
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_font_size_list**(theme_type: :ref:\`String\<class_String\>\`)
+\|const\| :ref:\`🔗\<class_Theme_method_get_font_size_list\>\`
+
+Returns a list of names for font size properties defined with
+`theme_type`{.docutils .literal}. Use
+:ref:\`get_font_size_type_list()\<class_Theme_method_get_font_size_type_list\>\`
+to get a list of possible theme type names.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_font_size_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_font_size_type_list\>\`
+
+Returns a list of all unique theme type names for font size properties.
+Use :ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get
+a list of all unique theme types.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_font_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_font_type_list\>\`
+
+Returns a list of all unique theme type names for
+:ref:\`Font\<class_Font\>\` properties. Use
+:ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get a
+list of all unique theme types.
+
+------------------------------------------------------------------------
+
+:ref:\`Texture2D\<class_Texture2D\>\` **get_icon**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_icon\>\`
+
+Returns the icon property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}, if it exists.
+
+Returns the engine fallback icon value if the property doesn\'t exist
+(see
+:ref:\`ThemeDB.fallback_icon\<class_ThemeDB_property_fallback_icon\>\`).
+Use :ref:\`has_icon()\<class_Theme_method_has_icon\>\` to check for
+existence.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_icon_list**(theme_type: :ref:\`String\<class_String\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_icon_list\>\`
+
+Returns a list of names for icon properties defined with
+`theme_type`{.docutils .literal}. Use
+:ref:\`get_icon_type_list()\<class_Theme_method_get_icon_type_list\>\`
+to get a list of possible theme type names.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_icon_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_icon_type_list\>\`
+
+Returns a list of all unique theme type names for icon properties. Use
+:ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get a
+list of all unique theme types.
+
+------------------------------------------------------------------------
+
+:ref:\`StyleBox\<class_StyleBox\>\` **get_stylebox**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_stylebox\>\`
+
+Returns the :ref:\`StyleBox\<class_StyleBox\>\` property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Returns the engine fallback stylebox value if the property doesn\'t
+exist (see
+:ref:\`ThemeDB.fallback_stylebox\<class_ThemeDB_property_fallback_stylebox\>\`).
+Use :ref:\`has_stylebox()\<class_Theme_method_has_stylebox\>\` to check
+for existence.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_stylebox_list**(theme_type: :ref:\`String\<class_String\>\`)
+\|const\| :ref:\`🔗\<class_Theme_method_get_stylebox_list\>\`
+
+Returns a list of names for :ref:\`StyleBox\<class_StyleBox\>\`
+properties defined with `theme_type`{.docutils .literal}. Use
+:ref:\`get_stylebox_type_list()\<class_Theme_method_get_stylebox_type_list\>\`
+to get a list of possible theme type names.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_stylebox_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_stylebox_type_list\>\`
+
+Returns a list of all unique theme type names for
+:ref:\`StyleBox\<class_StyleBox\>\` properties. Use
+:ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get a
+list of all unique theme types.
+
+------------------------------------------------------------------------
+
+:ref:\`Variant\<class_Variant\>\` **get_theme_item**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_theme_item\>\`
+
+Returns the theme property of `data_type`{.docutils .literal} defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}, if it
+exists.
+
+Returns the engine fallback value if the property doesn\'t exist (see
+:ref:\`ThemeDB\<class_ThemeDB\>\`). Use
+:ref:\`has_theme_item()\<class_Theme_method_has_theme_item\>\` to check
+for existence.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_theme_item_list**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`, theme_type:
+:ref:\`String\<class_String\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_theme_item_list\>\`
+
+Returns a list of names for properties of `data_type`{.docutils
+.literal} defined with `theme_type`{.docutils .literal}. Use
+:ref:\`get_theme_item_type_list()\<class_Theme_method_get_theme_item_type_list\>\`
+to get a list of possible theme type names.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_theme_item_type_list**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_theme_item_type_list\>\`
+
+Returns a list of all unique theme type names for `data_type`{.docutils
+.literal} properties. Use
+:ref:\`get_type_list()\<class_Theme_method_get_type_list\>\` to get a
+list of all unique theme types.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_type_list**() \|const\|
+:ref:\`🔗\<class_Theme_method_get_type_list\>\`
+
+Returns a list of all unique theme type names. Use the appropriate
+`get_*_type_list`{.docutils .literal} method to get a list of unique
+theme types for a single data type.
+
+------------------------------------------------------------------------
+
+:ref:\`StringName\<class_StringName\>\`
+**get_type_variation_base**(theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_type_variation_base\>\`
+
+Returns the name of the base theme type if `theme_type`{.docutils
+.literal} is a valid variation type. Returns an empty string otherwise.
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**get_type_variation_list**(base_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_get_type_variation_list\>\`
+
+Returns a list of all type variations for the given
+`base_type`{.docutils .literal}.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_color**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_color\>\`
+
+Returns `true`{.docutils .literal} if the :ref:\`Color\<class_Color\>\`
+property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal} exists.
+
+Returns `false`{.docutils .literal} if it doesn\'t exist. Use
+:ref:\`set_color()\<class_Theme_method_set_color\>\` to define it.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_constant**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_constant\>\`
+
+Returns `true`{.docutils .literal} if the constant property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal} exists.
+
+Returns `false`{.docutils .literal} if it doesn\'t exist. Use
+:ref:\`set_constant()\<class_Theme_method_set_constant\>\` to define it.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_default_base_scale**() \|const\|
+:ref:\`🔗\<class_Theme_method_has_default_base_scale\>\`
+
+Returns `true`{.docutils .literal} if
+:ref:\`default_base_scale\<class_Theme_property_default_base_scale\>\`
+has a valid value.
+
+Returns `false`{.docutils .literal} if it doesn\'t. The value must be
+greater than `0.0`{.docutils .literal} to be considered valid.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_default_font**() \|const\|
+:ref:\`🔗\<class_Theme_method_has_default_font\>\`
+
+Returns `true`{.docutils .literal} if
+:ref:\`default_font\<class_Theme_property_default_font\>\` has a valid
+value.
+
+Returns `false`{.docutils .literal} if it doesn\'t.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_default_font_size**() \|const\|
+:ref:\`🔗\<class_Theme_method_has_default_font_size\>\`
+
+Returns `true`{.docutils .literal} if
+:ref:\`default_font_size\<class_Theme_property_default_font_size\>\` has
+a valid value.
+
+Returns `false`{.docutils .literal} if it doesn\'t. The value must be
+greater than `0`{.docutils .literal} to be considered valid.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_font**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_font\>\`
+
+Returns `true`{.docutils .literal} if the :ref:\`Font\<class_Font\>\`
+property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal} exists, or if the default theme font is
+set up (see
+:ref:\`has_default_font()\<class_Theme_method_has_default_font\>\`).
+
+Returns `false`{.docutils .literal} if neither exist. Use
+:ref:\`set_font()\<class_Theme_method_set_font\>\` to define the
+property.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_font_size**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_font_size\>\`
+
+Returns `true`{.docutils .literal} if the font size property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal} exists,
+or if the default theme font size is set up (see
+:ref:\`has_default_font_size()\<class_Theme_method_has_default_font_size\>\`).
+
+Returns `false`{.docutils .literal} if neither exist. Use
+:ref:\`set_font_size()\<class_Theme_method_set_font_size\>\` to define
+the property.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_icon**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_icon\>\`
+
+Returns `true`{.docutils .literal} if the icon property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal} exists.
+
+Returns `false`{.docutils .literal} if it doesn\'t exist. Use
+:ref:\`set_icon()\<class_Theme_method_set_icon\>\` to define it.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_stylebox**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_stylebox\>\`
+
+Returns `true`{.docutils .literal} if the
+:ref:\`StyleBox\<class_StyleBox\>\` property defined by `name`{.docutils
+.literal} and `theme_type`{.docutils .literal} exists.
+
+Returns `false`{.docutils .literal} if it doesn\'t exist. Use
+:ref:\`set_stylebox()\<class_Theme_method_set_stylebox\>\` to define it.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **has_theme_item**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_has_theme_item\>\`
+
+Returns `true`{.docutils .literal} if the theme property of
+`data_type`{.docutils .literal} defined by `name`{.docutils .literal}
+and `theme_type`{.docutils .literal} exists.
+
+Returns `false`{.docutils .literal} if it doesn\'t exist. Use
+:ref:\`set_theme_item()\<class_Theme_method_set_theme_item\>\` to define
+it.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **is_type_variation**(theme_type:
+:ref:\`StringName\<class_StringName\>\`, base_type:
+:ref:\`StringName\<class_StringName\>\`) \|const\|
+:ref:\`🔗\<class_Theme_method_is_type_variation\>\`
+
+Returns `true`{.docutils .literal} if `theme_type`{.docutils .literal}
+is marked as a variation of `base_type`{.docutils .literal}.
+
+------------------------------------------------------------------------
+
+\|void\| **merge_with**(other: :ref:\`Theme\<class_Theme\>\`)
+:ref:\`🔗\<class_Theme_method_merge_with\>\`
+
+Adds missing and overrides existing definitions with values from the
+`other`{.docutils .literal} theme resource.
+
+**Note:** This modifies the current theme. If you want to merge two
+themes together without modifying either one, create a new empty theme
+and merge the other two into it one after another.
+
+------------------------------------------------------------------------
+
+\|void\| **remove_type**(theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_remove_type\>\`
+
+Removes the theme type, gracefully discarding defined theme items. If
+the type is a variation, this information is also erased. If the type is
+a base for type variations, those variations lose their base.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_color**(old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_color\>\`
+
+Renames the :ref:\`Color\<class_Color\>\` property defined by
+`old_name`{.docutils .literal} and `theme_type`{.docutils .literal} to
+`name`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use :ref:\`has_color()\<class_Theme_method_has_color\>\`
+to check for existence, and
+:ref:\`clear_color()\<class_Theme_method_clear_color\>\` to remove the
+existing property.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_constant**(old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_constant\>\`
+
+Renames the constant property defined by `old_name`{.docutils .literal}
+and `theme_type`{.docutils .literal} to `name`{.docutils .literal}, if
+it exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use
+:ref:\`has_constant()\<class_Theme_method_has_constant\>\` to check for
+existence, and
+:ref:\`clear_constant()\<class_Theme_method_clear_constant\>\` to remove
+the existing property.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_font**(old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_font\>\`
+
+Renames the :ref:\`Font\<class_Font\>\` property defined by
+`old_name`{.docutils .literal} and `theme_type`{.docutils .literal} to
+`name`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use :ref:\`has_font()\<class_Theme_method_has_font\>\`
+to check for existence, and
+:ref:\`clear_font()\<class_Theme_method_clear_font\>\` to remove the
+existing property.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_font_size**(old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_font_size\>\`
+
+Renames the font size property defined by `old_name`{.docutils .literal}
+and `theme_type`{.docutils .literal} to `name`{.docutils .literal}, if
+it exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use
+:ref:\`has_font_size()\<class_Theme_method_has_font_size\>\` to check
+for existence, and
+:ref:\`clear_font_size()\<class_Theme_method_clear_font_size\>\` to
+remove the existing property.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_icon**(old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_icon\>\`
+
+Renames the icon property defined by `old_name`{.docutils .literal} and
+`theme_type`{.docutils .literal} to `name`{.docutils .literal}, if it
+exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use :ref:\`has_icon()\<class_Theme_method_has_icon\>\`
+to check for existence, and
+:ref:\`clear_icon()\<class_Theme_method_clear_icon\>\` to remove the
+existing property.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_stylebox**(old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_stylebox\>\`
+
+Renames the :ref:\`StyleBox\<class_StyleBox\>\` property defined by
+`old_name`{.docutils .literal} and `theme_type`{.docutils .literal} to
+`name`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use
+:ref:\`has_stylebox()\<class_Theme_method_has_stylebox\>\` to check for
+existence, and
+:ref:\`clear_stylebox()\<class_Theme_method_clear_stylebox\>\` to remove
+the existing property.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_theme_item**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`, old_name:
+:ref:\`StringName\<class_StringName\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_theme_item\>\`
+
+Renames the theme property of `data_type`{.docutils .literal} defined by
+`old_name`{.docutils .literal} and `theme_type`{.docutils .literal} to
+`name`{.docutils .literal}, if it exists.
+
+Fails if it doesn\'t exist, or if a similar property with the new name
+already exists. Use
+:ref:\`has_theme_item()\<class_Theme_method_has_theme_item\>\` to check
+for existence, and
+:ref:\`clear_theme_item()\<class_Theme_method_clear_theme_item\>\` to
+remove the existing property.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+\|void\| **rename_type**(old_theme_type:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_rename_type\>\`
+
+Renames the theme type `old_theme_type`{.docutils .literal} to
+`theme_type`{.docutils .literal}, if the old type exists and the new one
+doesn\'t exist.
+
+**Note:** Renaming a theme type to an empty name or a variation to a
+type associated with a built-in class removes type variation connections
+in a way that cannot be undone by reversing the rename alone.
+
+------------------------------------------------------------------------
+
+\|void\| **set_color**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`, color:
+:ref:\`Color\<class_Color\>\`)
+:ref:\`🔗\<class_Theme_method_set_color\>\`
+
+Creates or changes the value of the :ref:\`Color\<class_Color\>\`
+property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}. Use
+:ref:\`clear_color()\<class_Theme_method_clear_color\>\` to remove the
+property.
+
+------------------------------------------------------------------------
+
+\|void\| **set_constant**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`, constant:
+:ref:\`int\<class_int\>\`)
+:ref:\`🔗\<class_Theme_method_set_constant\>\`
+
+Creates or changes the value of the constant property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}. Use
+:ref:\`clear_constant()\<class_Theme_method_clear_constant\>\` to remove
+the property.
+
+------------------------------------------------------------------------
+
+\|void\| **set_font**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`, font:
+:ref:\`Font\<class_Font\>\`) :ref:\`🔗\<class_Theme_method_set_font\>\`
+
+Creates or changes the value of the :ref:\`Font\<class_Font\>\` property
+defined by `name`{.docutils .literal} and `theme_type`{.docutils
+.literal}. Use :ref:\`clear_font()\<class_Theme_method_clear_font\>\` to
+remove the property.
+
+------------------------------------------------------------------------
+
+\|void\| **set_font_size**(name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`, font_size:
+:ref:\`int\<class_int\>\`)
+:ref:\`🔗\<class_Theme_method_set_font_size\>\`
+
+Creates or changes the value of the font size property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}. Use
+:ref:\`clear_font_size()\<class_Theme_method_clear_font_size\>\` to
+remove the property.
+
+------------------------------------------------------------------------
+
+\|void\| **set_icon**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`, texture:
+:ref:\`Texture2D\<class_Texture2D\>\`)
+:ref:\`🔗\<class_Theme_method_set_icon\>\`
+
+Creates or changes the value of the icon property defined by
+`name`{.docutils .literal} and `theme_type`{.docutils .literal}. Use
+:ref:\`clear_icon()\<class_Theme_method_clear_icon\>\` to remove the
+property.
+
+------------------------------------------------------------------------
+
+\|void\| **set_stylebox**(name: :ref:\`StringName\<class_StringName\>\`,
+theme_type: :ref:\`StringName\<class_StringName\>\`, texture:
+:ref:\`StyleBox\<class_StyleBox\>\`)
+:ref:\`🔗\<class_Theme_method_set_stylebox\>\`
+
+Creates or changes the value of the :ref:\`StyleBox\<class_StyleBox\>\`
+property defined by `name`{.docutils .literal} and
+`theme_type`{.docutils .literal}. Use
+:ref:\`clear_stylebox()\<class_Theme_method_clear_stylebox\>\` to remove
+the property.
+
+------------------------------------------------------------------------
+
+\|void\| **set_theme_item**(data_type:
+:ref:\`DataType\<enum_Theme_DataType\>\`, name:
+:ref:\`StringName\<class_StringName\>\`, theme_type:
+:ref:\`StringName\<class_StringName\>\`, value:
+:ref:\`Variant\<class_Variant\>\`)
+:ref:\`🔗\<class_Theme_method_set_theme_item\>\`
+
+Creates or changes the value of the theme property of
+`data_type`{.docutils .literal} defined by `name`{.docutils .literal}
+and `theme_type`{.docutils .literal}. Use
+:ref:\`clear_theme_item()\<class_Theme_method_clear_theme_item\>\` to
+remove the property.
+
+Fails if the `value`{.docutils .literal} type is not accepted by
+`data_type`{.docutils .literal}.
+
+**Note:** This method is analogous to calling the corresponding data
+type specific method, but can be used for more generalized logic.
+
+------------------------------------------------------------------------
+
+\|void\| **set_type_variation**(theme_type:
+:ref:\`StringName\<class_StringName\>\`, base_type:
+:ref:\`StringName\<class_StringName\>\`)
+:ref:\`🔗\<class_Theme_method_set_type_variation\>\`
+
+Marks `theme_type`{.docutils .literal} as a variation of
+`base_type`{.docutils .literal}.
+
+This adds `theme_type`{.docutils .literal} as a suggested option for
+:ref:\`Control.theme_type_variation\<class_Control_property_theme_type_variation\>\`
+on a :ref:\`Control\<class_Control\>\` that is of the
+`base_type`{.docutils .literal} class.
+
+Variations can also be nested, i.e. `base_type`{.docutils .literal} can
+be another variation. If a chain of variations ends with a
+`base_type`{.docutils .literal} matching the class of the
+:ref:\`Control\<class_Control\>\`, the whole chain is going to be
+suggested as options.
+
+**Note:** Suggestions only show up if this theme resource is set as the
+project default theme. See
+:ref:\`ProjectSettings.gui/theme/custom\<class_ProjectSettings_property_gui/theme/custom\>\`.
+:::
+::::::::::
+:::::::::::

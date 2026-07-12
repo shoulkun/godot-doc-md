@@ -1,0 +1,58 @@
+:::::: document
+  ------------- ------
+  github_url:   hide
+  ------------- ------
+
+::::: {#audioeffecteq10 .section}
+[]{#class-audioeffecteq10}
+
+# AudioEffectEQ10
+
+**Inherits:** :ref:\`AudioEffectEQ\<class_AudioEffectEQ\>\` **\<**
+:ref:\`AudioEffect\<class_AudioEffect\>\` **\<**
+:ref:\`Resource\<class_Resource\>\` **\<**
+:ref:\`RefCounted\<class_RefCounted\>\` **\<**
+:ref:\`Object\<class_Object\>\`
+
+Adds a 10-band equalizer audio effect to an Audio bus. Gives you control
+over frequencies from 31 Hz to 16000 Hz.
+
+Each frequency can be modulated between -60/+24 dB.
+
+::: {#description .classref-introduction-group .section}
+## Description
+
+Frequency bands:
+
+Band 1: 31 Hz
+
+Band 2: 62 Hz
+
+Band 3: 125 Hz
+
+Band 4: 250 Hz
+
+Band 5: 500 Hz
+
+Band 6: 1000 Hz
+
+Band 7: 2000 Hz
+
+Band 8: 4000 Hz
+
+Band 9: 8000 Hz
+
+Band 10: 16000 Hz
+
+See also :ref:\`AudioEffectEQ\<class_AudioEffectEQ\>\`,
+:ref:\`AudioEffectEQ6\<class_AudioEffectEQ6\>\`,
+:ref:\`AudioEffectEQ21\<class_AudioEffectEQ21\>\`.
+:::
+
+::: {#tutorials .classref-introduction-group .section}
+## Tutorials
+
+- :doc:\`Audio buses \<../tutorials/audio/audio_buses\>\`
+:::
+:::::
+::::::

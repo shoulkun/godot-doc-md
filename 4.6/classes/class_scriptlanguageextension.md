@@ -1,0 +1,1162 @@
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: document
+  ------------- ------
+  github_url:   hide
+  ------------- ------
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: {#scriptlanguageextension .section}
+[]{#class-scriptlanguageextension}
+
+# ScriptLanguageExtension
+
+**Inherits:** :ref:\`ScriptLanguage\<class_ScriptLanguage\>\` **\<**
+:ref:\`Object\<class_Object\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this class. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+::: {#methods .classref-reftable-group .section}
+## Methods
+
+  -------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  \|void\|                                                                   :ref:\`_add_global_constant\<class_ScriptLanguageExtension_private_method__add_global_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`, value: :ref:\`Variant\<class_Variant\>\`) \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_add_named_global_constant\<class_ScriptLanguageExtension_private_method__add_named_global_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`, value: :ref:\`Variant\<class_Variant\>\`) \|virtual\| \|required\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_auto_indent_code\<class_ScriptLanguageExtension_private_method__auto_indent_code\>\`(code: :ref:\`String\<class_String\>\`, from_line: :ref:\`int\<class_int\>\`, to_line: :ref:\`int\<class_int\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_can_inherit_from_file\<class_ScriptLanguageExtension_private_method__can_inherit_from_file\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_can_make_function\<class_ScriptLanguageExtension_private_method__can_make_function\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_complete_code\<class_ScriptLanguageExtension_private_method__complete_code\>\`(code: :ref:\`String\<class_String\>\`, path: :ref:\`String\<class_String\>\`, owner: :ref:\`Object\<class_Object\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`Object\<class_Object\>\`                                            :ref:\`_create_script\<class_ScriptLanguageExtension_private_method__create_script\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]   :ref:\`_debug_get_current_stack_info\<class_ScriptLanguageExtension_private_method__debug_get_current_stack_info\>\`() \|virtual\| \|required\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_debug_get_error\<class_ScriptLanguageExtension_private_method__debug_get_error\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_debug_get_globals\<class_ScriptLanguageExtension_private_method__debug_get_globals\>\`(max_subitems: :ref:\`int\<class_int\>\`, max_depth: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`int\<class_int\>\`                                                  :ref:\`_debug_get_stack_level_count\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_count\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_debug_get_stack_level_function\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_function\>\`(level: :ref:\`int\<class_int\>\`) \|virtual\| \|required\| \|const\|
+  `void*`{.docutils .literal}                                                :ref:\`_debug_get_stack_level_instance\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_instance\>\`(level: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`int\<class_int\>\`                                                  :ref:\`_debug_get_stack_level_line\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_line\>\`(level: :ref:\`int\<class_int\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_debug_get_stack_level_locals\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_locals\>\`(level: :ref:\`int\<class_int\>\`, max_subitems: :ref:\`int\<class_int\>\`, max_depth: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_debug_get_stack_level_members\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_members\>\`(level: :ref:\`int\<class_int\>\`, max_subitems: :ref:\`int\<class_int\>\`, max_depth: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_debug_get_stack_level_source\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_source\>\`(level: :ref:\`int\<class_int\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_debug_parse_stack_level_expression\<class_ScriptLanguageExtension_private_method__debug_parse_stack_level_expression\>\`(level: :ref:\`int\<class_int\>\`, expression: :ref:\`String\<class_String\>\`, max_subitems: :ref:\`int\<class_int\>\`, max_depth: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`int\<class_int\>\`                                                  :ref:\`_find_function\<class_ScriptLanguageExtension_private_method__find_function\>\`(function: :ref:\`String\<class_String\>\`, code: :ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+  \|void\|                                                                   :ref:\`_finish\<class_ScriptLanguageExtension_private_method__finish\>\`() \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_frame\<class_ScriptLanguageExtension_private_method__frame\>\`() \|virtual\| \|required\|
+  :ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]   :ref:\`_get_built_in_templates\<class_ScriptLanguageExtension_private_method__get_built_in_templates\>\`(object: :ref:\`StringName\<class_StringName\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`                      :ref:\`_get_comment_delimiters\<class_ScriptLanguageExtension_private_method__get_comment_delimiters\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`                      :ref:\`_get_doc_comment_delimiters\<class_ScriptLanguageExtension_private_method__get_doc_comment_delimiters\>\`() \|virtual\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_get_extension\<class_ScriptLanguageExtension_private_method__get_extension\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_get_global_class_name\<class_ScriptLanguageExtension_private_method__get_global_class_name\>\`(path: :ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_get_name\<class_ScriptLanguageExtension_private_method__get_name\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]   :ref:\`_get_public_annotations\<class_ScriptLanguageExtension_private_method__get_public_annotations\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_get_public_constants\<class_ScriptLanguageExtension_private_method__get_public_constants\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]   :ref:\`_get_public_functions\<class_ScriptLanguageExtension_private_method__get_public_functions\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`                      :ref:\`_get_recognized_extensions\<class_ScriptLanguageExtension_private_method__get_recognized_extensions\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`                      :ref:\`_get_reserved_words\<class_ScriptLanguageExtension_private_method__get_reserved_words\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`PackedStringArray\<class_PackedStringArray\>\`                      :ref:\`_get_string_delimiters\<class_ScriptLanguageExtension_private_method__get_string_delimiters\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_get_type\<class_ScriptLanguageExtension_private_method__get_type\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_handles_global_class_type\<class_ScriptLanguageExtension_private_method__handles_global_class_type\>\`(type: :ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_has_named_classes\<class_ScriptLanguageExtension_private_method__has_named_classes\>\`() \|virtual\| \|const\|
+  \|void\|                                                                   :ref:\`_init\<class_ScriptLanguageExtension_private_method__init\>\`() \|virtual\| \|required\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_is_control_flow_keyword\<class_ScriptLanguageExtension_private_method__is_control_flow_keyword\>\`(keyword: :ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_is_using_templates\<class_ScriptLanguageExtension_private_method__is_using_templates\>\`() \|virtual\| \|required\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_lookup_code\<class_ScriptLanguageExtension_private_method__lookup_code\>\`(code: :ref:\`String\<class_String\>\`, symbol: :ref:\`String\<class_String\>\`, path: :ref:\`String\<class_String\>\`, owner: :ref:\`Object\<class_Object\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_make_function\<class_ScriptLanguageExtension_private_method__make_function\>\`(class_name: :ref:\`String\<class_String\>\`, function_name: :ref:\`String\<class_String\>\`, function_args: :ref:\`PackedStringArray\<class_PackedStringArray\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`Script\<class_Script\>\`                                            :ref:\`_make_template\<class_ScriptLanguageExtension_private_method__make_template\>\`(template: :ref:\`String\<class_String\>\`, class_name: :ref:\`String\<class_String\>\`, base_class_name: :ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`Error\<enum_@GlobalScope_Error\>\`                                 :ref:\`_open_in_external_editor\<class_ScriptLanguageExtension_private_method__open_in_external_editor\>\`(script: :ref:\`Script\<class_Script\>\`, line: :ref:\`int\<class_int\>\`, column: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_overrides_external_editor\<class_ScriptLanguageExtension_private_method__overrides_external_editor\>\`() \|virtual\| \|required\|
+  :ref:\`ScriptNameCasing\<enum_ScriptLanguage_ScriptNameCasing\>\`          :ref:\`_preferred_file_name_casing\<class_ScriptLanguageExtension_private_method__preferred_file_name_casing\>\`() \|virtual\| \|const\|
+  :ref:\`int\<class_int\>\`                                                  :ref:\`_profiling_get_accumulated_data\<class_ScriptLanguageExtension_private_method__profiling_get_accumulated_data\>\`(info_array: `ScriptLanguageExtensionProfilingInfo*`{.docutils .literal}, info_max: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  :ref:\`int\<class_int\>\`                                                  :ref:\`_profiling_get_frame_data\<class_ScriptLanguageExtension_private_method__profiling_get_frame_data\>\`(info_array: `ScriptLanguageExtensionProfilingInfo*`{.docutils .literal}, info_max: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_profiling_set_save_native_calls\<class_ScriptLanguageExtension_private_method__profiling_set_save_native_calls\>\`(enable: :ref:\`bool\<class_bool\>\`) \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_profiling_start\<class_ScriptLanguageExtension_private_method__profiling_start\>\`() \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_profiling_stop\<class_ScriptLanguageExtension_private_method__profiling_stop\>\`() \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_reload_all_scripts\<class_ScriptLanguageExtension_private_method__reload_all_scripts\>\`() \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_reload_scripts\<class_ScriptLanguageExtension_private_method__reload_scripts\>\`(scripts: :ref:\`Array\<class_Array\>\`, soft_reload: :ref:\`bool\<class_bool\>\`) \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_reload_tool_script\<class_ScriptLanguageExtension_private_method__reload_tool_script\>\`(script: :ref:\`Script\<class_Script\>\`, soft_reload: :ref:\`bool\<class_bool\>\`) \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_remove_named_global_constant\<class_ScriptLanguageExtension_private_method__remove_named_global_constant\>\`(name: :ref:\`StringName\<class_StringName\>\`) \|virtual\| \|required\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_supports_builtin_mode\<class_ScriptLanguageExtension_private_method__supports_builtin_mode\>\`() \|virtual\| \|required\| \|const\|
+  :ref:\`bool\<class_bool\>\`                                                :ref:\`_supports_documentation\<class_ScriptLanguageExtension_private_method__supports_documentation\>\`() \|virtual\| \|required\| \|const\|
+  \|void\|                                                                   :ref:\`_thread_enter\<class_ScriptLanguageExtension_private_method__thread_enter\>\`() \|virtual\| \|required\|
+  \|void\|                                                                   :ref:\`_thread_exit\<class_ScriptLanguageExtension_private_method__thread_exit\>\`() \|virtual\| \|required\|
+  :ref:\`Dictionary\<class_Dictionary\>\`                                    :ref:\`_validate\<class_ScriptLanguageExtension_private_method__validate\>\`(script: :ref:\`String\<class_String\>\`, path: :ref:\`String\<class_String\>\`, validate_functions: :ref:\`bool\<class_bool\>\`, validate_errors: :ref:\`bool\<class_bool\>\`, validate_warnings: :ref:\`bool\<class_bool\>\`, validate_safe_lines: :ref:\`bool\<class_bool\>\`) \|virtual\| \|required\| \|const\|
+  :ref:\`String\<class_String\>\`                                            :ref:\`_validate_path\<class_ScriptLanguageExtension_private_method__validate_path\>\`(path: :ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+  -------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+:::
+
+------------------------------------------------------------------------
+
+::::::::::::::::::::::::: {#enumerations .classref-descriptions-group .section}
+## Enumerations
+
+enum **LookupResultType**:
+:ref:\`🔗\<enum_ScriptLanguageExtension_LookupResultType\>\`
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_SCRIPT_LOCATION** = `0`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS** = `1`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_CONSTANT** = `2`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_PROPERTY** = `3`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_METHOD** = `4`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_SIGNAL** = `5`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_ENUM** = `6`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_TBD_GLOBALSCOPE** = `7`{.docutils .literal}
+
+**Deprecated:** This constant may be changed or removed in future
+versions.
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_CLASS_ANNOTATION** = `8`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_LOCAL_CONSTANT** = `9`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_LOCAL_VARIABLE** = `10`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`LookupResultType\<enum_ScriptLanguageExtension_LookupResultType\>\`
+**LOOKUP_RESULT_MAX** = `11`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+enum **CodeCompletionLocation**:
+:ref:\`🔗\<enum_ScriptLanguageExtension_CodeCompletionLocation\>\`
+
+:ref:\`CodeCompletionLocation\<enum_ScriptLanguageExtension_CodeCompletionLocation\>\`
+**LOCATION_LOCAL** = `0`{.docutils .literal}
+
+The option is local to the location of the code completion query - e.g.
+a local variable. Subsequent value of location represent options from
+the outer class, the exact value represent how far they are (in terms of
+inner classes).
+
+:ref:\`CodeCompletionLocation\<enum_ScriptLanguageExtension_CodeCompletionLocation\>\`
+**LOCATION_PARENT_MASK** = `256`{.docutils .literal}
+
+The option is from the containing class or a parent class, relative to
+the location of the code completion query. Perform a bitwise OR with the
+class depth (e.g. `0`{.docutils .literal} for the local class,
+`1`{.docutils .literal} for the parent, `2`{.docutils .literal} for the
+grandparent, etc.) to store the depth of an option in the class or a
+parent class.
+
+:ref:\`CodeCompletionLocation\<enum_ScriptLanguageExtension_CodeCompletionLocation\>\`
+**LOCATION_OTHER_USER_CODE** = `512`{.docutils .literal}
+
+The option is from user code which is not local and not in a derived
+class (e.g. Autoload Singletons).
+
+:ref:\`CodeCompletionLocation\<enum_ScriptLanguageExtension_CodeCompletionLocation\>\`
+**LOCATION_OTHER** = `1024`{.docutils .literal}
+
+The option is from other engine code, not covered by the other enum
+constants - e.g. built-in classes.
+
+------------------------------------------------------------------------
+
+enum **CodeCompletionKind**:
+:ref:\`🔗\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_CLASS** = `0`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_FUNCTION** = `1`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_SIGNAL** = `2`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_VARIABLE** = `3`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_MEMBER** = `4`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_ENUM** = `5`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_CONSTANT** = `6`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_NODE_PATH** = `7`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_FILE_PATH** = `8`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_PLAIN_TEXT** = `9`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+:ref:\`CodeCompletionKind\<enum_ScriptLanguageExtension_CodeCompletionKind\>\`
+**CODE_COMPLETION_KIND_MAX** = `10`{.docutils .literal}
+
+::: {.contribute .docutils .container}
+There is currently no description for this enum. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+:::::::::::::::::::::::::
+
+------------------------------------------------------------------------
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: {#method-descriptions .classref-descriptions-group .section}
+## Method Descriptions
+
+\|void\| **_add_global_constant**(name:
+:ref:\`StringName\<class_StringName\>\`, value:
+:ref:\`Variant\<class_Variant\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__add_global_constant\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_add_named_global_constant**(name:
+:ref:\`StringName\<class_StringName\>\`, value:
+:ref:\`Variant\<class_Variant\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__add_named_global_constant\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_auto_indent_code**(code:
+:ref:\`String\<class_String\>\`, from_line: :ref:\`int\<class_int\>\`,
+to_line: :ref:\`int\<class_int\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__auto_indent_code\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_can_inherit_from_file**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__can_inherit_from_file\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_can_make_function**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__can_make_function\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\` **_complete_code**(code:
+:ref:\`String\<class_String\>\`, path: :ref:\`String\<class_String\>\`,
+owner: :ref:\`Object\<class_Object\>\`) \|virtual\| \|required\|
+\|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__complete_code\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Object\<class_Object\>\` **_create_script**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__create_script\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]
+**_debug_get_current_stack_info**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_current_stack_info\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_debug_get_error**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_error\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\`
+**_debug_get_globals**(max_subitems: :ref:\`int\<class_int\>\`,
+max_depth: :ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_globals\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **_debug_get_stack_level_count**()
+\|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_count\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\`
+**_debug_get_stack_level_function**(level: :ref:\`int\<class_int\>\`)
+\|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_function\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+`void*`{.docutils .literal} **_debug_get_stack_level_instance**(level:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_instance\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **_debug_get_stack_level_line**(level:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_line\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\`
+**_debug_get_stack_level_locals**(level: :ref:\`int\<class_int\>\`,
+max_subitems: :ref:\`int\<class_int\>\`, max_depth:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_locals\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\`
+**_debug_get_stack_level_members**(level: :ref:\`int\<class_int\>\`,
+max_subitems: :ref:\`int\<class_int\>\`, max_depth:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_members\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\`
+**_debug_get_stack_level_source**(level: :ref:\`int\<class_int\>\`)
+\|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_get_stack_level_source\>\`
+
+Returns the source associated with a given debug stack position.
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\`
+**_debug_parse_stack_level_expression**(level:
+:ref:\`int\<class_int\>\`, expression: :ref:\`String\<class_String\>\`,
+max_subitems: :ref:\`int\<class_int\>\`, max_depth:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__debug_parse_stack_level_expression\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **_find_function**(function:
+:ref:\`String\<class_String\>\`, code: :ref:\`String\<class_String\>\`)
+\|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__find_function\>\`
+
+Returns the line where the function is defined in the code, or
+[`-1`{.docutils .literal}](.pre) if the function is not present.
+
+------------------------------------------------------------------------
+
+\|void\| **_finish**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__finish\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_frame**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__frame\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]
+**_get_built_in_templates**(object:
+:ref:\`StringName\<class_StringName\>\`) \|virtual\| \|required\|
+\|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_built_in_templates\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**_get_comment_delimiters**() \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_comment_delimiters\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**_get_doc_comment_delimiters**() \|virtual\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_doc_comment_delimiters\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_get_extension**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_extension\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\`
+**_get_global_class_name**(path: :ref:\`String\<class_String\>\`)
+\|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_global_class_name\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_get_name**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_name\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]
+**_get_public_annotations**() \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_public_annotations\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\` **_get_public_constants**()
+\|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_public_constants\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Array\<class_Array\>\`\[:ref:\`Dictionary\<class_Dictionary\>\`\]
+**_get_public_functions**() \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_public_functions\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**_get_recognized_extensions**() \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_recognized_extensions\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**_get_reserved_words**() \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_reserved_words\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`
+**_get_string_delimiters**() \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_string_delimiters\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_get_type**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__get_type\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_handles_global_class_type**(type:
+:ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__handles_global_class_type\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_has_named_classes**() \|virtual\|
+\|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__has_named_classes\>\`
+
+**Deprecated:** This method is not called by the engine.
+
+------------------------------------------------------------------------
+
+\|void\| **_init**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__init\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_is_control_flow_keyword**(keyword:
+:ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__is_control_flow_keyword\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_is_using_templates**() \|virtual\|
+\|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__is_using_templates\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\` **_lookup_code**(code:
+:ref:\`String\<class_String\>\`, symbol:
+:ref:\`String\<class_String\>\`, path: :ref:\`String\<class_String\>\`,
+owner: :ref:\`Object\<class_Object\>\`) \|virtual\| \|required\|
+\|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__lookup_code\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_make_function**(class_name:
+:ref:\`String\<class_String\>\`, function_name:
+:ref:\`String\<class_String\>\`, function_args:
+:ref:\`PackedStringArray\<class_PackedStringArray\>\`) \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__make_function\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Script\<class_Script\>\` **_make_template**(template:
+:ref:\`String\<class_String\>\`, class_name:
+:ref:\`String\<class_String\>\`, base_class_name:
+:ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__make_template\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Error\<enum_@GlobalScope_Error\>\`
+**_open_in_external_editor**(script: :ref:\`Script\<class_Script\>\`,
+line: :ref:\`int\<class_int\>\`, column: :ref:\`int\<class_int\>\`)
+\|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__open_in_external_editor\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_overrides_external_editor**()
+\|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__overrides_external_editor\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`ScriptNameCasing\<enum_ScriptLanguage_ScriptNameCasing\>\`
+**_preferred_file_name_casing**() \|virtual\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__preferred_file_name_casing\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\`
+**_profiling_get_accumulated_data**(info_array:
+`ScriptLanguageExtensionProfilingInfo*`{.docutils .literal}, info_max:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__profiling_get_accumulated_data\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`int\<class_int\>\` **_profiling_get_frame_data**(info_array:
+`ScriptLanguageExtensionProfilingInfo*`{.docutils .literal}, info_max:
+:ref:\`int\<class_int\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__profiling_get_frame_data\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_profiling_set_save_native_calls**(enable:
+:ref:\`bool\<class_bool\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__profiling_set_save_native_calls\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_profiling_start**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__profiling_start\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_profiling_stop**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__profiling_stop\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_reload_all_scripts**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__reload_all_scripts\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_reload_scripts**(scripts: :ref:\`Array\<class_Array\>\`,
+soft_reload: :ref:\`bool\<class_bool\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__reload_scripts\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_reload_tool_script**(script:
+:ref:\`Script\<class_Script\>\`, soft_reload:
+:ref:\`bool\<class_bool\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__reload_tool_script\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_remove_named_global_constant**(name:
+:ref:\`StringName\<class_StringName\>\`) \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__remove_named_global_constant\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_supports_builtin_mode**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__supports_builtin_mode\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`bool\<class_bool\>\` **_supports_documentation**() \|virtual\|
+\|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__supports_documentation\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_thread_enter**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__thread_enter\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+\|void\| **_thread_exit**() \|virtual\| \|required\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__thread_exit\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`Dictionary\<class_Dictionary\>\` **_validate**(script:
+:ref:\`String\<class_String\>\`, path: :ref:\`String\<class_String\>\`,
+validate_functions: :ref:\`bool\<class_bool\>\`, validate_errors:
+:ref:\`bool\<class_bool\>\`, validate_warnings:
+:ref:\`bool\<class_bool\>\`, validate_safe_lines:
+:ref:\`bool\<class_bool\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__validate\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+
+------------------------------------------------------------------------
+
+:ref:\`String\<class_String\>\` **_validate_path**(path:
+:ref:\`String\<class_String\>\`) \|virtual\| \|required\| \|const\|
+:ref:\`🔗\<class_ScriptLanguageExtension_private_method__validate_path\>\`
+
+::: {.contribute .docutils .container}
+There is currently no description for this method. Please help us by
+[contributing
+one](https://contributing.godotengine.org/en/latest/documentation/class_reference.html){.reference
+.external}!
+:::
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::

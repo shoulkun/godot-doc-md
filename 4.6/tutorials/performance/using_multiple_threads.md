@@ -1,0 +1,99 @@
+:::::::::: {#using-multiple-threads .document}
+[]{#doc-using-multiple-threads}
+
+# Using multiple threads {#using-multiple-threads .title}
+
+::::: {#threads .section}
+# Threads
+
+Threads allow simultaneous execution of code. It allows off-loading work
+from the main thread.
+
+Godot supports threads and provides many handy functions to use them.
+
+::: {.admonition .note}
+Note
+
+If using other languages (C#, C++), it may be easier to use the
+threading classes they support.
+:::
+
+::: {.admonition .warning}
+Warning
+
+Before using a built-in class in a thread, read
+:ref:\`doc_thread_safe_apis\` first to check whether it can be safely
+used in a thread.
+:::
+:::::
+
+:::: {#creating-a-thread .section}
+# Creating a Thread
+
+To create a thread, use the following code:
+
+Your function will, then, run in a separate thread until it returns.
+Even if the function has returned already, the thread must collect it,
+so call
+:ref:\`Thread.wait_to_finish()\<class_Thread_method_wait_to_finish\>\`,
+which will wait until the thread is done (if not done yet), then
+properly dispose of it.
+
+::: {.admonition .warning}
+Warning
+
+Creating threads is a slow operation, especially on Windows. To avoid
+unnecessary performance overhead, make sure to create threads before
+heavy processing is needed instead of creating threads just-in-time.
+
+For example, if you need multiple threads during gameplay, you can
+create threads while the level is loading and only actually start
+processing with them later on.
+
+Additionally, locking and unlocking of mutexes can also be an expensive
+operation. Locking should be done carefully; avoid locking too often (or
+for too long).
+:::
+::::
+
+::: {#mutexes .section}
+[]{#doc-using-multiple-threads-mutexes}
+
+# Mutexes
+
+Accessing objects or data from multiple threads is not always supported
+(if you do it, it will cause unexpected behaviors or crashes). Read the
+:ref:\`doc_thread_safe_apis\` documentation to understand which engine
+APIs support multiple thread access.
+
+When processing your own data or calling your own functions, as a rule,
+try to avoid accessing the same data directly from different threads.
+You may run into synchronization problems, as the data is not always
+updated between CPU cores when modified. Always use a
+:ref:\`Mutex\<class_Mutex\>\` when accessing a piece of data from
+different threads.
+
+When calling :ref:\`Mutex.lock()\<class_Mutex_method_lock\>\`, a thread
+ensures that all other threads will be blocked (put on suspended state)
+if they try to *lock* the same mutex. When the mutex is unlocked by
+calling :ref:\`Mutex.unlock()\<class_Mutex_method_unlock\>\`, the other
+threads will be allowed to proceed with the lock (but only one at a
+time).
+
+Here is an example of using a Mutex:
+:::
+
+::: {#semaphores .section}
+# Semaphores
+
+Sometimes you want your thread to work *\"on demand\"*. In other words,
+tell it when to work and let it suspend when it isn\'t doing anything.
+For this, :ref:\`Semaphores\<class_Semaphore\>\` are used. The function
+:ref:\`Semaphore.wait()\<class_Semaphore_method_wait\>\` is used in the
+thread to suspend it until some data arrives.
+
+The main thread, instead, uses
+:ref:\`Semaphore.post()\<class_Semaphore_method_post\>\` to signal that
+data is ready to be processed:
+:::
+::::::::::

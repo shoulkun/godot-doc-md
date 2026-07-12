@@ -1,0 +1,13 @@
+::: {#control-node-gallery .document}
+[]{#doc-control-node-gallery}
+
+# Control node gallery {#control-node-gallery .title}
+
+Here is a list of common Control nodes with their name next to them:
+
+![](/img/control_gallery.webp)
+
+The Control Gallery demo pictured above can be found [on
+GitHub](https://github.com/godotengine/godot-demo-projects/tree/master/gui/control_gallery){.reference
+.external}.
+:::
